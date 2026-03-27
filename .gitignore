@@ -1,0 +1,11 @@
+# Ignore everything at the root except what we explicitly track
+/*
+!.gitignore
+!CLAUDE.md
+!.claude/
+
+# Ignore gstack compiled binaries (arch-specific, built locally via ./setup)
+.claude/skills/gstack/browse/dist/
+.claude/skills/gstack/bin/gstack-global-discover
+.claude/skills/gstack/node_modules/
+.claude/skills/gstack/.agents/
